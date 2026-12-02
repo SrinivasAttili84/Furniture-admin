@@ -1,0 +1,48 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: $color-bg-app;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.contentArea {
+  width: 100%;
+  max-width: $content-max-width;
+  margin: 0 auto;
+  padding: $space-6 $space-8 $space-12;
+
+  @include mobile {
+    padding: $space-4 $space-4 $space-10;
+  }
+}
+
+.content {
+  min-width: 0;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.skipLink {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: $z-toast;
+  padding: 8px 12px;
+  background: $color-bg-surface;
+  border-radius: $radius-md;
+  box-shadow: $shadow-md;
+  font-size: $font-size-sm;
+  transform: translateY(-200%);
+
+  &:focus {
+    transform: none;
+  }
+}

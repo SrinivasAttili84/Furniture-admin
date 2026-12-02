@@ -1,0 +1,24 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  margin: $space-4 $space-5 0;
+  padding: $space-3 $space-4;
+  border: 1px solid rgba($color-primary, 0.2);
+  border-radius: $radius-md;
+  background: $color-primary-soft;
+}
+
+.count {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+}

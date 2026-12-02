@@ -1,0 +1,85 @@
+.card {
+  @include surface-card;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: $space-5 $space-6;
+  color: $color-text;
+  text-decoration: none;
+  transition:
+    box-shadow 180ms ease,
+    transform 180ms ease,
+    border-color 180ms ease;
+  @include focus-ring;
+
+  &:hover {
+    box-shadow: $shadow-md;
+    border-color: $color-secondary;
+    transform: translateY(-1px);
+  }
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $space-2;
+}
+
+.iconWrap {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: $radius-md;
+  background: $color-primary-soft;
+  color: $color-primary;
+}
+
+.open {
+  color: $color-text-muted;
+  opacity: 0.7;
+}
+
+.label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-muted;
+}
+
+.value {
+  font-family: $font-heading;
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semibold;
+  letter-spacing: -0.01em;
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+  @include truncate;
+}
+
+.change {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+}
+
+.compare {
+  font-weight: $font-weight-regular;
+  color: $color-text-muted;
+}
+
+.positive {
+  color: $color-success-text;
+}
+
+.negative {
+  color: $color-danger-text;
+}
+
+.neutral {
+  color: $color-text-muted;
+}

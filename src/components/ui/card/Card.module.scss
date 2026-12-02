@@ -1,0 +1,43 @@
+.card {
+  @include surface-card;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+  padding: $space-5 $space-6;
+  border-bottom: 1px solid $color-line;
+  flex-wrap: wrap;
+}
+
+.heading {
+  min-width: 0;
+}
+
+.title {
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+}
+
+.description {
+  margin-top: 2px;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.body {
+  padding: $space-6;
+}
+
+.flush {
+  padding: 0;
+}

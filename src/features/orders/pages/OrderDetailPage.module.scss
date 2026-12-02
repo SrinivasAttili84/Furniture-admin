@@ -1,0 +1,83 @@
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  margin-bottom: $space-4;
+  color: $color-text-muted;
+  font-size: $font-size-md;
+  text-decoration: none;
+
+  &:hover {
+    color: $color-text;
+  }
+
+  @include focus-ring;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+  margin-bottom: $space-5;
+}
+
+.headingMeta {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  margin-top: $space-2;
+  color: $color-text-muted;
+  font-size: $font-size-md;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: $space-5;
+  align-items: start;
+
+  @include tablet-down {
+    grid-template-columns: 1fr;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  min-width: 0;
+}
+
+.section {
+  @include surface-card;
+  padding: $space-5;
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  min-width: 0;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.invoiceSection {
+  margin-top: $space-5;
+}
+
+.loading {
+  padding: $space-6;
+  color: $color-text-muted;
+  text-align: center;
+}

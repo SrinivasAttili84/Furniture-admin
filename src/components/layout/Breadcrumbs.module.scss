@@ -1,0 +1,42 @@
+.nav {
+  margin-bottom: $space-3;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: $font-size-sm;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.link {
+  color: $color-text-muted;
+  text-decoration: none;
+  border-radius: $radius-sm;
+  @include focus-ring;
+
+  &:hover {
+    color: $color-primary;
+    text-decoration: underline;
+  }
+}
+
+.current {
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+.separator {
+  color: $color-text-muted;
+  opacity: 0.6;
+}

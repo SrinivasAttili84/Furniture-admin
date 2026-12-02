@@ -1,0 +1,64 @@
+.wrapper {
+  @include surface-card;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.th {
+  padding: 14px $space-5;
+  background: $color-surface-muted;
+  border-bottom: 1px solid $color-line;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $color-text-muted;
+  white-space: nowrap;
+}
+
+.td {
+  padding: 14px $space-5;
+  border-bottom: 1px solid $color-line;
+  font-size: $font-size-sm;
+  color: $color-text;
+  vertical-align: middle;
+}
+
+.tr:last-child .td {
+  border-bottom: 0;
+}
+
+.tr:hover .td {
+  background: $color-surface-muted;
+}
+
+.start {
+  text-align: left;
+}
+
+.center {
+  text-align: center;
+}
+
+.end {
+  text-align: right;
+}
+
+// Used when the table sits inside another card, so only one surface is drawn.
+.embedded {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}

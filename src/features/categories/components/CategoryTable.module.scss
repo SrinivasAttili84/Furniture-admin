@@ -1,0 +1,124 @@
+.scroller {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 960px;
+  border-collapse: collapse;
+  font-size: $font-size-sm;
+
+  th,
+  td {
+    padding: $space-3 $space-4;
+    border-bottom: 1px solid $color-line;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th {
+    background: $color-surface-muted;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.02em;
+    color: $color-text-muted;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+}
+
+.row {
+  transition: background-color 150ms ease, box-shadow 150ms ease;
+
+  &:hover {
+    background: rgba($color-primary, 0.03);
+  }
+}
+
+.draggable {
+  cursor: grab;
+}
+
+.dragging {
+  opacity: 0.5;
+}
+
+.dropTarget {
+  box-shadow: inset 0 2px 0 $color-primary;
+}
+
+.orderCell {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.handle {
+  display: grid;
+  place-items: center;
+  color: $color-text-muted;
+  cursor: grab;
+}
+
+.thumb {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 40px;
+  overflow: hidden;
+  border: 1px solid $color-line;
+  border-radius: $radius-md;
+  background: $color-background;
+  color: $color-text-muted;
+}
+
+.thumbImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nameParent {
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.nameChild {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: $space-6;
+  color: $color-text;
+}
+
+.childIcon {
+  color: $color-text-muted;
+}
+
+.muted {
+  color: $color-text-muted;
+}
+
+.description {
+  display: block;
+  max-width: 320px;
+  @include truncate;
+  color: $color-text-muted;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.actionsCell {
+  text-align: right !important;
+  white-space: nowrap;
+}

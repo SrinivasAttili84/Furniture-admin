@@ -1,0 +1,68 @@
+.panel {
+  @include surface-card;
+  overflow: hidden;
+  padding-bottom: $space-4;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: $space-3;
+  padding: $space-5;
+  border-bottom: 1px solid $color-line;
+}
+
+.search {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.select {
+  flex: 0 1 180px;
+  min-width: 160px;
+}
+
+.hint {
+  margin: $space-3 $space-5 0;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  margin-bottom: $space-5;
+  padding: $space-3 $space-4;
+  border: 1px solid rgba($color-success, 0.3);
+  border-radius: $radius-md;
+  background: $color-success-soft;
+  color: $color-success-text;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.error {
+  margin-bottom: $space-5;
+  padding: $space-3 $space-4;
+  border: 1px solid rgba($color-danger, 0.3);
+  border-radius: $radius-md;
+  background: $color-danger-soft;
+  color: $color-danger-text;
+  font-size: $font-size-sm;
+}
+
+.noticeClose {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: $radius-sm;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  @include focus-ring;
+}

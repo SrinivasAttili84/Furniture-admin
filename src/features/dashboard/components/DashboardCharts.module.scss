@@ -1,0 +1,82 @@
+.chartWrap {
+  min-width: 0;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+  margin-bottom: $space-4;
+}
+
+.donutWrap {
+  position: relative;
+  min-width: 0;
+}
+
+.donutCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  text-align: center;
+}
+
+.donutValue {
+  font-family: $font-heading;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.donutLabel {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.categoryList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: $space-4 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categoryRow {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: $space-3;
+  padding: 8px $space-2;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  transition: background-color 150ms ease;
+}
+
+.categoryActive {
+  background: $color-surface-muted;
+}
+
+.categorySwatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.categoryName {
+  color: $color-text;
+}
+
+.categoryShare {
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.emptyChart {
+  padding: $space-6 0;
+}

@@ -1,0 +1,22 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: $color-primary;
+  color: #fff;
+  font-weight: $font-weight-semibold;
+}
+
+.md {
+  width: 36px;
+  height: 36px;
+  font-size: $font-size-sm;
+}
+
+.sm {
+  width: 28px;
+  height: 28px;
+  font-size: $font-size-xs;
+}

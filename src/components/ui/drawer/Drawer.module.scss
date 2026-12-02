@@ -1,0 +1,123 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: $z-overlay;
+  background: rgba($color-primary, 0.35);
+  animation: fade 160ms ease-out;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  width: min(360px, 100vw);
+  background: $color-bg-surface;
+  box-shadow: $shadow-lg;
+  outline: none;
+}
+
+.right {
+  right: 0;
+  animation: slide-from-right 220ms ease-out;
+}
+
+.left {
+  left: 0;
+  animation: slide-from-left 220ms ease-out;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+  padding: $space-5;
+  border-bottom: 1px solid $color-line;
+}
+
+.title {
+  font-family: $font-heading;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: $radius-md;
+  background: transparent;
+  color: $color-text-muted;
+  @include focus-ring;
+
+  &:hover {
+    background: $color-background;
+  }
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding: $space-5;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+  padding: $space-4 $space-5;
+  border-top: 1px solid $color-line;
+}
+
+// Sidebar variant reuses the dark navigation palette so the mobile menu matches desktop.
+.sidebarVariant {
+  background: $color-bg-sidebar;
+  color: #fff;
+
+  .header {
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .title {
+    color: #fff;
+  }
+
+  .close {
+    color: $color-sidebar-text;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-from-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes slide-from-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: none;
+  }
+}

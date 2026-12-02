@@ -1,0 +1,31 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid $color-border;
+  border-radius: $radius-pill;
+  background: $color-bg-surface;
+  color: $color-text;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  transition:
+    opacity 150ms ease,
+    border-color 150ms ease;
+  @include focus-ring;
+
+  &:hover {
+    border-color: $color-secondary;
+  }
+}
+
+.inactive {
+  opacity: 0.45;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

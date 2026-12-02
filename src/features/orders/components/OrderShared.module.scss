@@ -1,0 +1,244 @@
+.panel {
+  @include surface-card;
+  overflow: hidden;
+  padding-bottom: $space-4;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: $space-3;
+  padding: $space-5;
+}
+
+.toolbarSearch {
+  flex: 1 1 240px;
+  min-width: 200px;
+}
+
+.toolbarSelect {
+  flex: 0 1 180px;
+  min-width: 160px;
+}
+
+.cellStack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.primaryText {
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+.secondaryText {
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: $space-2;
+}
+
+.card {
+  @include surface-card;
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+  padding: $space-5;
+  min-width: 0;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.muted {
+  margin: 0;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.definitions {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: $space-2 $space-4;
+  margin: 0;
+  font-size: $font-size-md;
+
+  dt {
+    color: $color-text-muted;
+  }
+
+  dd {
+    margin: 0;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: $color-text;
+  }
+}
+
+.definitionsStrong {
+  font-weight: $font-weight-semibold;
+}
+
+.thumb {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  object-fit: cover;
+  border-radius: $radius-md;
+  background: $color-surface-muted;
+}
+
+.productCell {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  min-width: 0;
+}
+
+.alert {
+  margin: 0;
+  padding: $space-3 $space-4;
+  border-radius: $radius-md;
+  background: $color-danger-soft;
+  color: $color-danger-text;
+  font-size: $font-size-md;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  padding: $space-3 $space-4;
+  border-radius: $radius-md;
+  background: $color-success-soft;
+  color: $color-success-text;
+  font-size: $font-size-md;
+}
+
+.formGrid {
+  display: grid;
+  gap: $space-4;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.timelineItem {
+  position: relative;
+  padding-left: $space-5;
+  border-left: 2px solid $color-border;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: $color-primary;
+  }
+}
+
+.timelineTitle {
+  margin: 0;
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+.timelineMeta {
+  margin: 2px 0 0;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.invoice {
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  padding: $space-6;
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+}
+
+.invoiceHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: $space-4;
+}
+
+.invoiceGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-5;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.invoiceTotals {
+  margin-left: auto;
+  width: min(100%, 360px);
+}
+
+.invoiceTableWrap {
+  overflow-x: auto;
+}
+
+.invoiceTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: $font-size-md;
+
+  th,
+  td {
+    padding: $space-3;
+    border-bottom: 1px solid $color-border;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    font-weight: $font-weight-medium;
+  }
+
+}
+
+.right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,106 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.scroller {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  font-size: $font-size-sm;
+
+  th,
+  td {
+    padding: $space-3 $space-4;
+    border-bottom: 1px solid $color-line;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th {
+    background: $color-surface-muted;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.02em;
+    color: $color-text-muted;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  tbody tr {
+    transition: background-color 150ms ease;
+
+    &:hover {
+      background: rgba($color-primary, 0.03);
+    }
+  }
+}
+
+.rowSelected {
+  background: $color-primary-soft !important;
+}
+
+.checkCell {
+  width: 44px;
+}
+
+.num {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.numMuted {
+  @extend .num;
+  color: $color-text-muted;
+  text-decoration: line-through;
+}
+
+.name {
+  display: block;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.sub {
+  display: block;
+  margin-top: 2px;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: $font-size-xs;
+  color: $color-text;
+  white-space: nowrap;
+}
+
+.muted {
+  color: $color-text-muted;
+  white-space: nowrap;
+}
+
+.featured {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: $color-accent;
+  font-weight: $font-weight-semibold;
+  white-space: nowrap;
+}
+
+.actionsCell {
+  width: 130px;
+  text-align: right !important;
+}
+
+.actions {
+  display: inline-flex;
+  gap: 2px;
+}

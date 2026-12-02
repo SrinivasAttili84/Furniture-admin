@@ -1,0 +1,18 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: $space-3;
+  padding: $space-5;
+  border-bottom: 1px solid $color-line;
+}
+
+.search {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.select {
+  flex: 0 1 180px;
+  min-width: 160px;
+}

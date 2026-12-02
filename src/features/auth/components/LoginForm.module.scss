@@ -1,0 +1,123 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  margin-bottom: $space-2;
+}
+
+.mobileLogo {
+  display: none;
+  margin-bottom: $space-4;
+
+  @include mobile {
+    display: inline-flex;
+  }
+}
+
+.title {
+  font-family: $font-heading;
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-semibold;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-size: $font-size-base;
+  color: $color-text-muted;
+}
+
+.alert {
+  padding: $space-3 $space-4;
+  background: $color-danger-soft;
+  border: 1px solid rgba($color-danger, 0.25);
+  border-radius: $radius-md;
+  color: $color-danger-text;
+  font-size: $font-size-sm;
+}
+
+.iconButton {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: $radius-md;
+  background: transparent;
+  color: $color-text-muted;
+  @include focus-ring;
+
+  &:hover {
+    background: $color-background;
+    color: $color-text;
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  margin-top: -$space-1;
+}
+
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  font-size: $font-size-sm;
+  color: $color-text;
+  cursor: pointer;
+}
+
+.checkInput {
+  width: 16px;
+  height: 16px;
+  accent-color: $color-primary;
+  cursor: pointer;
+}
+
+.linkButton {
+  border: 0;
+  background: transparent;
+  color: $color-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+
+  &:disabled {
+    color: $color-text-muted;
+    opacity: 0.8;
+  }
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+  text-transform: lowercase;
+
+  &::before,
+  &::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: $color-line;
+  }
+}
+
+.demo {
+  padding: $space-3 $space-4;
+  background: $color-surface-muted;
+  border: 1px dashed $color-border;
+  border-radius: $radius-md;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+  text-align: center;
+}

@@ -1,0 +1,188 @@
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: $radius-sm;
+  color: $color-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  text-decoration: none;
+  white-space: nowrap;
+  @include focus-ring;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.orderLink {
+  color: $color-primary;
+  font-weight: $font-weight-semibold;
+  text-decoration: none;
+  border-radius: $radius-sm;
+  @include focus-ring;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rowLink {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  padding: 10px $space-2;
+  border-radius: $radius-md;
+  color: $color-text;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+  @include focus-ring;
+
+  &:hover {
+    background: $color-surface-muted;
+  }
+}
+
+.rank {
+  width: 18px;
+  flex-shrink: 0;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text-muted;
+  text-align: center;
+}
+
+.thumb {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 44px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: $radius-md;
+  background: $color-background;
+  border: 1px solid $color-line;
+}
+
+.thumbImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbFallback {
+  color: $color-primary;
+  opacity: 0.6;
+}
+
+.rowBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.rowTitle {
+  @include truncate;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.rowMeta {
+  @include truncate;
+  margin-top: 2px;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.rowValue {
+  flex-shrink: 0;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+  font-variant-numeric: tabular-nums;
+}
+
+.alertIcon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.alertOut {
+  background: $color-danger-soft;
+  color: $color-danger-text;
+}
+
+.alertLow {
+  background: $color-warning-soft;
+  color: $color-warning-text;
+}
+
+.activityIcon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.order {
+  background: $color-primary-soft;
+  color: $color-primary;
+}
+
+.signup {
+  background: $color-info-soft;
+  color: $color-info-text;
+}
+
+.return {
+  background: $color-danger-soft;
+  color: $color-danger-text;
+}
+
+.activityText {
+  font-size: $font-size-sm;
+  line-height: 1.45;
+  color: $color-text-muted;
+
+  strong {
+    color: $color-text;
+    font-weight: $font-weight-semibold;
+  }
+}
+
+.activityMeta {
+  margin-top: 2px;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.activityRow {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-3;
+  padding: 10px $space-2;
+}
+
+.loadingRows {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  padding: $space-2 0;
+}

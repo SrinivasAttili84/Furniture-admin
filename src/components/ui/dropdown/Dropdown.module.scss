@@ -1,0 +1,61 @@
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  padding: 4px;
+  border: 0;
+  border-radius: $radius-pill;
+  background: transparent;
+  color: $color-text;
+  @include focus-ring;
+}
+
+.menu {
+  min-width: 220px;
+  padding: $space-2;
+}
+
+.header {
+  padding: $space-2 $space-3 $space-3;
+  margin-bottom: $space-2;
+  border-bottom: 1px solid $color-line;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  width: 100%;
+  padding: 9px $space-3;
+  border: 0;
+  border-radius: $radius-sm;
+  background: transparent;
+  color: $color-text;
+  font-size: $font-size-sm;
+  text-align: left;
+  @include focus-ring;
+
+  &:hover:not(:disabled),
+  &:focus-visible {
+    background: $color-background;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+  }
+}
+
+.danger {
+  color: $color-danger-text;
+}
+
+.icon {
+  display: flex;
+  color: $color-text-muted;
+}
+
+.separator {
+  height: 1px;
+  margin: $space-2 0;
+  background: $color-line;
+}

@@ -1,0 +1,107 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  padding-bottom: 96px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: $color-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  text-decoration: none;
+  border-radius: $radius-sm;
+  @include focus-ring;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.alert {
+  padding: $space-3 $space-4;
+  border: 1px solid rgba($color-danger, 0.3);
+  border-radius: $radius-md;
+  background: $color-danger-soft;
+  color: $color-danger-text;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: $space-6;
+  align-items: start;
+
+  @include tablet-down {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.nav {
+  position: sticky;
+  top: calc($topbar-height + $space-6);
+  padding: $space-4;
+  border: 1px solid $color-line;
+  border-radius: $radius-lg;
+  background: $color-bg-surface;
+
+  ol {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: $radius-md;
+    color: $color-text-muted;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    text-decoration: none;
+    @include focus-ring;
+
+    &:hover {
+      background: $color-surface-muted;
+      color: $color-text;
+    }
+  }
+
+  @include tablet-down {
+    display: none;
+  }
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  min-width: 0;
+}
+
+.footer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: $z-sticky;
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+  padding: $space-3 $space-6;
+  border-top: 1px solid $color-line;
+  background: $color-bg-surface;
+  box-shadow: $shadow-md;
+
+  @include tablet-down {
+    left: 0;
+  }
+}

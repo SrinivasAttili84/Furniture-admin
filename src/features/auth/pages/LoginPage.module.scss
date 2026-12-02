@@ -1,0 +1,74 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 100vh;
+  background: $color-bg-app;
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.brandPanel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: $space-8;
+  padding: $space-12;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(circle at 20% 15%, rgba($color-secondary, 0.25), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba($color-accent, 0.18), transparent 40%),
+    linear-gradient(160deg, #1a4a3b 0%, $color-primary 60%, #0b2a21 100%);
+
+  @include mobile {
+    display: none;
+  }
+}
+
+.brandCopy {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  max-width: 440px;
+}
+
+.brandTagline {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: $color-secondary;
+}
+
+.brandHeadline {
+  font-family: $font-heading;
+  font-size: 2.5rem;
+  font-weight: $font-weight-semibold;
+  line-height: 1.15;
+  color: #fff;
+}
+
+.brandBody {
+  font-size: $font-size-base;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.copyright {
+  font-size: $font-size-xs;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.formPanel {
+  display: grid;
+  place-items: center;
+  padding: $space-8 $space-6;
+}
+
+.formWrap {
+  width: 100%;
+  max-width: 400px;
+}

@@ -1,0 +1,43 @@
+// Brand palette (from the design brief)
+$color-primary: #123d30;
+$color-secondary: #a8b9a5;
+$color-background: #f7f5f0;
+$color-surface: #ffffff;
+$color-text-primary: #252a27;
+$color-text-secondary: #777d77;
+$color-border: #e8e6df;
+$color-success: #26865b;
+$color-warning: #e69a35;
+$color-danger: #d9534f;
+
+// Derived tokens (approved extensions for states and charts shown in the design)
+$color-primary-hover: #0e3027;
+$color-primary-soft: #e6ece7;
+$color-sidebar-active: #1e5242;
+$color-sidebar-text: #d6e0d8;
+$color-accent: #c9a46a;          // tan/gold: promo banners, secondary chart series
+$color-accent-soft: #f4ebdd;
+$color-info: #3a6ea5;            // "Shipped" status
+$color-info-soft: #e5edf6;
+$color-pending: #6b5b95;         // "Pending" status
+$color-pending-soft: #ece9f4;
+$color-success-soft: #e3f2ea;
+$color-warning-soft: #fbf0e0;
+$color-danger-soft: #f9e5e4;
+$color-focus-ring: #3a6ea5;
+
+// Semantic aliases used by components
+$color-bg-app: $color-background;
+$color-bg-surface: $color-surface;
+$color-bg-sidebar: $color-primary;
+$color-text: $color-text-primary;
+$color-text-muted: $color-text-secondary;
+$color-line: $color-border;
+
+// Text tones for status and danger copy (darker shades for legible contrast on light surfaces)
+$color-success-text: #1f6e4a;
+$color-warning-text: #9a5f12;
+$color-danger-text: #b5403c;
+$color-info-text: #2d5a87;
+$color-pending-text: #5a4a80;
+$color-surface-muted: #faf9f5;

@@ -1,0 +1,26 @@
+.utilisation {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 120px;
+}
+
+.meter {
+  width: 100%;
+  height: 8px;
+  appearance: none;
+  border-radius: 999px;
+  overflow: hidden;
+
+  &::-webkit-progress-bar {
+    background: $color-border;
+  }
+
+  &::-webkit-progress-value {
+    background: $color-primary;
+  }
+
+  &::-moz-progress-bar {
+    background: $color-primary;
+  }
+}

@@ -1,0 +1,33 @@
+.wrap {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: $space-3;
+  cursor: pointer;
+}
+
+.input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  flex-shrink: 0;
+  accent-color: $color-primary;
+  cursor: pointer;
+  @include focus-ring;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+.hint {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}

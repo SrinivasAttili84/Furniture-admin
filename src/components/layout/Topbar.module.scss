@@ -1,0 +1,45 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: $z-sticky;
+  display: flex;
+  align-items: center;
+  gap: $space-4;
+  height: $topbar-height;
+  padding: 0 $space-8;
+  background: $color-bg-surface;
+  border-bottom: 1px solid $color-line;
+
+  @include mobile {
+    padding: 0 $space-4;
+    gap: $space-3;
+  }
+}
+
+.menuButton {
+  display: none;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: $radius-md;
+  background: transparent;
+  color: $color-text;
+  @include focus-ring;
+
+  &:hover {
+    background: $color-background;
+  }
+
+  @include mobile {
+    display: grid;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  margin-left: auto;
+}

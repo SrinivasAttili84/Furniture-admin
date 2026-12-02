@@ -1,0 +1,55 @@
+export const ENDPOINTS = {
+  auth: {
+    login: '/auth/login',
+    logout: '/auth/logout',
+  },
+  notifications: {
+    list: '/notifications',
+    markAllRead: '/notifications/read-all',
+  },
+  dashboard: {
+    summary: '/dashboard/summary',
+  },
+  products: {
+    list: '/products',
+    export: '/products/export',
+    bulkStatus: '/products/bulk-status',
+    bulkDelete: '/products/bulk-delete',
+    detail: (id: string) => `/products/${id}`,
+    duplicate: (id: string) => `/products/${id}/duplicate`,
+  },
+  categories: {
+    list: '/categories',
+    detail: (id: string) => `/categories/${id}`,
+    reorder: '/categories/reorder',
+  },
+  inventory: {
+    warehouses: '/inventory/warehouses',
+    levels: '/inventory/levels',
+    transactions: '/inventory/transactions',
+    adjust: '/inventory/adjustments',
+    transfer: '/inventory/transfers',
+    damage: '/inventory/damage',
+    writeOff: '/inventory/damage/write-off',
+    suppliers: '/inventory/suppliers',
+    supplierDetail: (id: string) => `/inventory/suppliers/${id}`,
+    purchaseOrders: '/inventory/purchase-orders',
+    purchaseOrderDetail: (id: string) => `/inventory/purchase-orders/${id}`,
+    receivePurchaseOrder: (id: string) => `/inventory/purchase-orders/${id}/receive`,
+  },
+  orders: {
+    list: '/orders',
+    detail: (id: string) => `/orders/${id}`,
+    updateStatus: (id: string) => `/orders/${id}/status`,
+    ship: (id: string) => `/orders/${id}/ship`,
+    cancel: (id: string) => `/orders/${id}/cancel`,
+    requestReturn: (id: string) => `/orders/${id}/returns`,
+    resolveReturn: (id: string, returnId: string) => `/orders/${id}/returns/${returnId}`,
+  },
+  customers: {
+    list: '/customers',
+    detail: (id: string) => `/customers/${id}`,
+    addresses: (id: string) => `/customers/${id}/addresses`,
+    tickets: (id: string) => `/customers/${id}/tickets`,
+  },
+} as const

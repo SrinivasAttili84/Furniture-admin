@@ -1,0 +1,134 @@
+.panel {
+  @include surface-card;
+  overflow: hidden;
+  padding-bottom: $space-4;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: $space-3;
+  padding: $space-5;
+}
+
+.toolbarSearch {
+  flex: 1 1 240px;
+  min-width: 200px;
+}
+
+.toolbarSelect {
+  flex: 0 1 180px;
+  min-width: 160px;
+}
+
+.cellStack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.primaryText {
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+.secondaryText {
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: $space-2;
+}
+
+.alertText {
+  font-size: $font-size-xs;
+  color: $color-warning-text;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: $space-3;
+  margin-bottom: $space-5;
+}
+
+.kpi {
+  @include surface-card;
+  display: flex;
+  flex-direction: column;
+  gap: $space-1;
+  padding: $space-4;
+}
+
+.kpiLabel {
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.kpiValue {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpiSub {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $space-4;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.span2 {
+  grid-column: 1 / -1;
+}
+
+.formHint {
+  margin: 0;
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+}
+
+.lineCard {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: $space-3;
+  align-items: end;
+  padding: $space-3;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}

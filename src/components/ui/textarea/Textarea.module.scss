@@ -1,0 +1,29 @@
+.textarea {
+  width: 100%;
+  min-height: 96px;
+  padding: $space-3 $space-4;
+  background: $color-bg-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  color: $color-text;
+  font-size: $font-size-md;
+  line-height: $line-height-normal;
+  resize: vertical;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+
+  &::placeholder {
+    color: #a3a9a4;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px rgba($color-primary, 0.12);
+  }
+
+  &[aria-invalid='true'] {
+    border-color: $color-danger;
+  }
+}
