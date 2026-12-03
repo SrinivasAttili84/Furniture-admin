@@ -1,3 +1,3 @@
 export const STORAGE_KEYS = {
-  session: 'furnilux.admin.session',
+  session: 'megonix.admin.session',
 } as const

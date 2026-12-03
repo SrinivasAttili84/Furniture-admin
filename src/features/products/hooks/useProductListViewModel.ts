@@ -90,7 +90,7 @@ export function useProductListViewModel() {
   const exportCsv = useMutation({
     mutationFn: () => productService.listAll(filterQuery),
     onSuccess: (rows) => {
-      downloadCsv(`furnilux-products-${new Date().toISOString().slice(0, 10)}.csv`, buildProductsCsv(rows))
+      downloadCsv(`megonix-products-${new Date().toISOString().slice(0, 10)}.csv`, buildProductsCsv(rows))
       setNotice(STRINGS.products.exported(rows.length))
     },
   })

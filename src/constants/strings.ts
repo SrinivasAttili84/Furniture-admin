@@ -1,9 +1,9 @@
 export const STRINGS = {
   app: {
-    name: 'FurniLux',
+    name: 'Megonix AI',
     portal: 'Admin Portal',
     tagline: 'Dream. Decor. Live Better.',
-    copyright: `© ${new Date().getFullYear()} FurniLux. All rights reserved.`,
+    copyright: `© ${new Date().getFullYear()} Megonix AI. All rights reserved.`,
   },
   nav: {
     dashboard: 'Dashboard',
