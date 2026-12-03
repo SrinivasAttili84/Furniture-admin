@@ -47,7 +47,7 @@
   gap: $space-2;
   height: $topbar-height;
   padding: 0 $space-5;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid $color-sidebar-divider;
 }
 
 .toggle {
@@ -64,7 +64,7 @@
 
   &:hover {
     background: rgba(255, 255, 255, 0.12);
-    color: #fff;
+    color: $color-white;
   }
 }
 
@@ -101,13 +101,13 @@
 
   &:hover {
     background: rgba(255, 255, 255, 0.06);
-    color: #fff;
+    color: $color-white;
   }
 }
 
 .active {
   background: $color-sidebar-active;
-  color: #fff;
+  color: $color-white;
   box-shadow: inset 3px 0 0 $color-secondary;
 
   .icon {
@@ -129,7 +129,7 @@
   gap: $space-3;
   min-width: 0;
   padding: $space-4 $space-5;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid $color-sidebar-divider;
 }
 
 .userText {
@@ -142,7 +142,7 @@
   @include truncate;
   font-size: $font-size-sm;
   font-weight: $font-weight-semibold;
-  color: #fff;
+  color: $color-white;
 }
 
 .userRole {

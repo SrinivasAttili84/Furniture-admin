@@ -41,3 +41,11 @@ $color-danger-text: #b5403c;
 $color-info-text: #2d5a87;
 $color-pending-text: #5a4a80;
 $color-surface-muted: #faf9f5;
+
+// Named neutrals and brand tones (replace raw hex values in components)
+$color-white: #ffffff;
+$color-placeholder: #a3a9a4;
+$color-skeleton-base: #eeece5;
+$color-brand-deep: #1a4a3b;
+$color-brand-darkest: #0b2a21;
+$color-sidebar-divider: rgba(255, 255, 255, 0.08);

@@ -32,6 +32,21 @@ export const queryKeys = {
     list: (query: unknown) => [...queryKeys.orders.lists(), query] as const,
     detail: (id: string) => [...queryKeys.orders.all, 'detail', id] as const,
   },
+  promotions: {
+    all: ['promotions'] as const,
+    coupons: () => [...queryKeys.promotions.all, 'coupons'] as const,
+    campaigns: () => [...queryKeys.promotions.all, 'campaigns'] as const,
+  },
+  returns: {
+    all: ['returns'] as const,
+    lists: () => [...queryKeys.returns.all, 'list'] as const,
+    list: (query: unknown) => [...queryKeys.returns.lists(), query] as const,
+  },
+  reviews: {
+    all: ['reviews'] as const,
+    list: (query: unknown) => [...queryKeys.reviews.all, 'reviews', query] as const,
+    questions: (query: unknown) => [...queryKeys.reviews.all, 'questions', query] as const,
+  },
   customers: {
     all: ['customers'] as const,
     lists: () => [...queryKeys.customers.all, 'list'] as const,

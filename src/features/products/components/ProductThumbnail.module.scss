@@ -7,8 +7,8 @@
 .frame {
   display: grid;
   place-items: center;
-  width: 56px;
-  height: 44px;
+  width: 64px;
+  height: 48px;
   overflow: hidden;
   border: 1px solid $color-line;
   border-radius: $radius-md;
@@ -38,7 +38,7 @@
   padding: 0 6px;
   border-radius: $radius-pill;
   background: $color-primary;
-  color: #fff;
+  color: $color-white;
   font-size: 11px;
   font-weight: $font-weight-semibold;
 }

@@ -1,0 +1,64 @@
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: $space-1;
+  min-width: 0;
+}
+
+.title {
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.body {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.muted {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.starOn {
+  color: $color-warning;
+  fill: $color-warning;
+}
+
+.starOff {
+  color: $color-border;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: $space-2;
+}
+
+.formGrid {
+  display: grid;
+  gap: $space-4;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+  margin-top: $space-5;
+}
+
+.formError {
+  margin: $space-3 0 0;
+  color: $color-danger-text;
+  font-size: $font-size-sm;
+}

@@ -1,0 +1,76 @@
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: $space-1;
+  min-width: 0;
+}
+
+.code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: $font-weight-semibold;
+  letter-spacing: 0.04em;
+  color: $color-text;
+}
+
+.title {
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.muted {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: $space-2;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $space-4;
+
+  @include tablet-down {
+    grid-template-columns: 1fr;
+  }
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.checkList {
+  display: grid;
+  gap: $space-2;
+  max-height: 180px;
+  overflow-y: auto;
+  padding: $space-3;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  background: $color-bg-surface;
+}
+
+.sectionLabel {
+  display: block;
+  margin-bottom: $space-2;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+  margin-top: $space-5;
+}
+
+.formError {
+  margin: $space-3 0 0;
+  color: $color-danger-text;
+  font-size: $font-size-sm;
+}

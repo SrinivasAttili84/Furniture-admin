@@ -46,6 +46,26 @@ export const ENDPOINTS = {
     requestReturn: (id: string) => `/orders/${id}/returns`,
     resolveReturn: (id: string, returnId: string) => `/orders/${id}/returns/${returnId}`,
   },
+  promotions: {
+    coupons: '/promotions/coupons',
+    coupon: (id: string) => `/promotions/coupons/${id}`,
+    campaigns: '/promotions/campaigns',
+    campaign: (id: string) => `/promotions/campaigns/${id}`,
+  },
+  returns: {
+    list: '/returns',
+    approve: (id: string) => `/returns/${id}/approve`,
+    reject: (id: string) => `/returns/${id}/reject`,
+    complete: (id: string) => `/returns/${id}/complete`,
+    refund: (id: string) => `/returns/${id}/refund`,
+  },
+  reviews: {
+    list: '/reviews',
+    moderate: (id: string) => `/reviews/${id}/moderation`,
+    questions: '/reviews/questions',
+    answer: (id: string) => `/reviews/questions/${id}/answer`,
+    moderateQuestion: (id: string) => `/reviews/questions/${id}/moderation`,
+  },
   customers: {
     list: '/customers',
     detail: (id: string) => `/customers/${id}`,

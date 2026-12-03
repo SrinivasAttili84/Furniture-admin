@@ -1,0 +1,110 @@
+.panel {
+  @include surface-card;
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  padding: $space-5;
+}
+
+.header {
+  display: grid;
+  gap: $space-1;
+}
+
+.title {
+  margin: 0;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+.description {
+  margin: 0;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+}
+
+.addRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: $space-3;
+}
+
+.grow {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+.qty {
+  flex: 0 0 96px;
+}
+
+.items {
+  display: grid;
+  gap: $space-2;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space-3;
+  padding: $space-2 $space-3;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+}
+
+.itemRight {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  font-weight: $font-weight-medium;
+}
+
+.result {
+  display: grid;
+  gap: $space-2;
+  margin: 0;
+  padding-top: $space-4;
+  border-top: 1px solid $color-border;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: $font-size-sm;
+
+  dt {
+    color: $color-text-muted;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: $font-weight-medium;
+  }
+}
+
+.total {
+  font-size: $font-size-md;
+
+  dd {
+    font-weight: $font-weight-semibold;
+  }
+}
+
+.applies {
+  margin: $space-2 0 0;
+  font-size: $font-size-sm;
+  color: $color-success-text;
+}
+
+.blocked {
+  margin: $space-2 0 0;
+  font-size: $font-size-sm;
+  color: $color-danger-text;
+}

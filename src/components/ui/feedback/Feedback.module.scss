@@ -43,7 +43,7 @@
 .skeleton {
   display: block;
   border-radius: $radius-sm;
-  background: linear-gradient(90deg, #eeece5 25%, #f7f5f0 37%, #eeece5 63%);
+  background: linear-gradient(90deg, $color-skeleton-base 25%, $color-background 37%, $color-skeleton-base 63%);
   background-size: 400% 100%;
   animation: shimmer 1.4s ease infinite;
 }

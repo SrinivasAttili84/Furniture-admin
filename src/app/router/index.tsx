@@ -11,6 +11,9 @@ import { OrdersPage } from '@/features/orders/pages/OrdersPage'
 import { OrderDetailPage } from '@/features/orders/pages/OrderDetailPage'
 import { CustomersPage } from '@/features/customers/pages/CustomersPage'
 import { CustomerDetailPage } from '@/features/customers/pages/CustomerDetailPage'
+import { PromotionsPage } from '@/features/promotions/pages/PromotionsPage'
+import { ReturnsPage } from '@/features/returns/pages/ReturnsPage'
+import { ReviewsPage } from '@/features/reviews/pages/ReviewsPage'
 import { NotFoundPage } from '@/app/pages/NotFoundPage'
 import { RouteErrorPage } from '@/app/pages/RouteErrorPage'
 import { LoginPage } from '@/features/auth/pages/LoginPage'
@@ -41,6 +44,9 @@ const moduleRoutes: RouteObject[] = NAV_ITEMS.flatMap((item): RouteObject[] => {
   if (item.path === ROUTES.inventory) return [{ path: item.path.slice(1), element: <InventoryPage /> }]
   if (item.path === ROUTES.orders) return [{ path: item.path.slice(1), children: orderRoutes }]
   if (item.path === ROUTES.customers) return [{ path: item.path.slice(1), children: customerRoutes }]
+  if (item.path === ROUTES.promotions) return [{ path: item.path.slice(1), element: <PromotionsPage /> }]
+  if (item.path === ROUTES.reviews) return [{ path: item.path.slice(1), element: <ReviewsPage /> }]
+  if (item.path === ROUTES.returns) return [{ path: item.path.slice(1), element: <ReturnsPage /> }]
   return [{ path: item.path.slice(1), element: <ModulePlaceholderPage title={item.label} /> }]
 })
 

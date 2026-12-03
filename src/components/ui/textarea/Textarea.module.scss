@@ -14,7 +14,7 @@
     box-shadow 150ms ease;
 
   &::placeholder {
-    color: #a3a9a4;
+    color: $color-placeholder;
   }
 
   &:focus {

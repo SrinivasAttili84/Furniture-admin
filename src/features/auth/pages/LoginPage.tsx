@@ -4,6 +4,7 @@ import { BrandLogo } from '@/components/brand/BrandLogo'
 import { LoginForm } from '@/features/auth/components/LoginForm'
 import { ROUTES } from '@/constants/routes'
 import { STRINGS } from '@/constants/strings'
+import loginHero from '@/assets/brand/login-hero.png'
 import styles from './LoginPage.module.scss'
 
 export function LoginPage() {
@@ -23,6 +24,9 @@ export function LoginPage() {
           <p className={styles.brandBody}>{STRINGS.auth.brandBody}</p>
         </div>
         <p className={styles.copyright}>{STRINGS.app.copyright}</p>
+        <div className={styles.hero} aria-hidden="true">
+          <img src={loginHero} alt="" />
+        </div>
       </aside>
 
       <main className={styles.formPanel}>

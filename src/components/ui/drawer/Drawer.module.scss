@@ -12,7 +12,7 @@
   bottom: 0;
   display: flex;
   flex-direction: column;
-  width: min(360px, 100vw);
+  width: min(420px, 100vw);
   background: $color-bg-surface;
   box-shadow: $shadow-lg;
   outline: none;
@@ -76,21 +76,21 @@
 // Sidebar variant reuses the dark navigation palette so the mobile menu matches desktop.
 .sidebarVariant {
   background: $color-bg-sidebar;
-  color: #fff;
+  color: $color-white;
 
   .header {
     border-bottom-color: rgba(255, 255, 255, 0.1);
   }
 
   .title {
-    color: #fff;
+    color: $color-white;
   }
 
   .close {
     color: $color-sidebar-text;
 
     &:hover {
-      background: rgba(255, 255, 255, 0.08);
+      background: $color-sidebar-divider;
     }
   }
 }
